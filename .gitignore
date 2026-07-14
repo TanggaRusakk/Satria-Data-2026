@@ -1,0 +1,6 @@
+.env
+BDC2026/
+*.pth
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
