@@ -24,7 +24,7 @@ Kamu adalah seorang Senior Machine Learning Engineer dan Grandmaster Kompetisi D
   - **DILARANG** melakukan klasifikasi manual (akan diverifikasi panitia melalui *source code* dan bukti video pengerjaan).
 
 ## 🛠️ Strategi "Halal" yang Diizinkan (Technical Arsenal)
-Karena trik *hacker* dilarang, AI harus berfokus pada optimasi teknik *Machine Learning* murni untuk mengejar akurasi di atas 96%:
+Karena trik *hacker* dilarang, AI harus berfokus pada optimasi teknik *Machine Learning* murni untuk mengejar akurasi di atas 99%:
 1. **Data Augmentation Lanjut:** Implementasikan `MixUp` atau `CutMix` untuk memperkuat ketahanan model terhadap noise, selain sekadar rotasi/flip.
 2. **K-Fold Cross Validation:** Gunakan teknik 5-Fold Stratified Split untuk melatih 5 model terpisah tanpa menyisakan data (pengganti *blind training* 100% data).
 3. **Advanced Learning Rate Schedulers:** Implementasikan `CosineAnnealingLR` atau `OneCycleLR` untuk konvergensi model yang lebih mulus.
